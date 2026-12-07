@@ -1,9 +1,186 @@
-@import 'tailwindcss';
+@import '@fontsource-variable/inter';
 
-@source '../../vendor/laravel/framework/src/Illuminate/Pagination/resources/views/*.blade.php';
-@source '../../storage/framework/views/*.php';
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
 
-@theme {
-    --font-sans: 'Instrument Sans', ui-sans-serif, system-ui, sans-serif, 'Apple Color Emoji', 'Segoe UI Emoji',
-        'Segoe UI Symbol', 'Noto Color Emoji';
+/*
+|--------------------------------------------------------------------------
+| Estilos globais do AlergTO
+|--------------------------------------------------------------------------
+*/
+
+@layer base {
+
+    html {
+        font-family: 'Inter Variable', 'Inter', sans-serif;
+    }
+
+    body {
+        @apply bg-surface text-heading antialiased;
+    }
+
+    h1, h2, h3, h4, h5, h6 {
+        @apply font-semibold text-heading;
+    }
+
+    [x-cloak] {
+        display: none !important;
+    }
+
+    ::selection {
+        @apply bg-primary-100 text-primary-900;
+    }
+}
+
+/*
+|--------------------------------------------------------------------------
+| Componentes reutilizáveis
+|--------------------------------------------------------------------------
+*/
+
+@layer components {
+
+    /* Container principal */
+
+    .page-container {
+        @apply mx-auto w-full max-w-7xl px-4 py-6
+               sm:px-6 lg:px-8;
+    }
+
+    /* Cards */
+
+    .app-card {
+        @apply rounded-card border border-border
+               bg-white shadow-card;
+    }
+
+    .card-header {
+        @apply border-b border-border px-6 py-4;
+    }
+
+    .card-body {
+        @apply p-6;
+    }
+
+    /* Botões */
+
+    .btn-primary {
+        @apply inline-flex items-center justify-center gap-2
+               rounded-lg bg-primary px-4 py-2.5
+               text-sm font-medium text-white
+               transition-colors
+               hover:bg-primary-700
+               focus-visible:outline-none
+               focus-visible:ring-2
+               focus-visible:ring-primary-500
+               focus-visible:ring-offset-2
+               disabled:cursor-not-allowed
+               disabled:opacity-50;
+    }
+
+    .btn-secondary {
+        @apply inline-flex items-center justify-center gap-2
+               rounded-lg border border-slate-300
+               bg-white px-4 py-2.5
+               text-sm font-medium text-slate-700
+               transition-colors
+               hover:bg-slate-50
+               focus-visible:outline-none
+               focus-visible:ring-2
+               focus-visible:ring-primary-500
+               focus-visible:ring-offset-2
+               disabled:cursor-not-allowed
+               disabled:opacity-50;
+    }
+
+    .btn-danger {
+        @apply inline-flex items-center justify-center gap-2
+               rounded-lg bg-red-600 px-4 py-2.5
+               text-sm font-medium text-white
+               transition-colors
+               hover:bg-red-700
+               focus-visible:outline-none
+               focus-visible:ring-2
+               focus-visible:ring-red-500
+               focus-visible:ring-offset-2
+               disabled:cursor-not-allowed
+               disabled:opacity-50;
+    }
+
+    /* Formulários */
+
+    .form-label {
+        @apply mb-1.5 block text-sm
+               font-medium text-slate-700;
+    }
+
+    .form-input {
+        @apply block w-full rounded-lg
+               border-slate-300 bg-white
+               px-3 py-2.5 text-sm text-heading
+               placeholder:text-slate-400
+               focus:border-primary
+               focus:ring-primary;
+    }
+
+    .form-error {
+        @apply mt-1.5 text-sm text-red-700;
+    }
+
+    .form-help {
+        @apply mt-1.5 text-xs text-muted;
+    }
+
+    /* Tabelas */
+
+    .table-container {
+        @apply overflow-x-auto rounded-card
+               border border-border bg-white;
+    }
+
+    .app-table {
+        @apply w-full text-left text-sm;
+    }
+
+    .app-table thead {
+        @apply bg-slate-50 text-xs font-semibold
+               uppercase tracking-wide text-slate-600;
+    }
+
+    .app-table th {
+        @apply px-6 py-3.5;
+    }
+
+    .app-table td {
+        @apply border-t border-border px-6 py-4;
+    }
+
+    .app-table tbody tr {
+        @apply transition-colors hover:bg-slate-50;
+    }
+
+    /* Indicadores de estado */
+
+    .status-badge {
+        @apply inline-flex items-center gap-1.5
+               rounded-md px-2.5 py-1
+               text-xs font-medium;
+    }
+
+    .status-registered {
+        @apply bg-red-100 text-red-800;
+    }
+
+    .status-no-known {
+        @apply bg-emerald-100 text-emerald-800;
+    }
+
+    .status-unknown {
+        @apply bg-amber-100 text-amber-800;
+    }
+
+    .status-not-investigated {
+        @apply bg-slate-100 text-slate-700;
+    }
 }
