@@ -37,7 +37,6 @@ RUN apt-get update && apt-get install -y \
         zip \
         intl \
         bcmath \
-        opcache \
     && rm -rf /var/lib/apt/lists/*
 
 # Composer
