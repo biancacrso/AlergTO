@@ -9,6 +9,7 @@ use App\Models\Patient;
 use App\Models\Substance;
 use App\Models\AllergyRecord;
 use App\Observers\AuditObserver;
+use Illuminate\Support\Facades\URL;
 
 class AppServiceProvider extends ServiceProvider
 {
@@ -19,6 +20,11 @@ class AppServiceProvider extends ServiceProvider
 
     public function boot(): void
     {
+
+        if ($this->app->environment('production')) {
+            URL::forceScheme('https');
+        }
+
         User::observe(AuditObserver::class);
 
         HealthUnit::observe(AuditObserver::class);
