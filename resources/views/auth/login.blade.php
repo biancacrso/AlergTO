@@ -1,3 +1,4 @@
+
 <x-guest-layout>
 
     {{-- Cabeçalho --}}
@@ -7,7 +8,7 @@
         <h2 class="text-3xl font-bold
                    tracking-tight text-heading">
 
-            Acesse sua conta
+            Bem-vindo(a)!
 
         </h2>
 
@@ -18,7 +19,6 @@
         </p>
 
     </div>
-
 
     {{-- Mensagens de retorno --}}
 
@@ -33,7 +33,6 @@
 
     </div>
 
-
     {{-- Formulário de autenticação --}}
 
     <form method="POST"
@@ -41,7 +40,6 @@
           class="space-y-5">
 
         @csrf
-
 
         {{-- E-mail --}}
 
@@ -69,7 +67,6 @@
             />
 
         </div>
-
 
         {{-- Senha --}}
 
@@ -99,10 +96,10 @@
                 <button
                     type="button"
                     @click="showPassword = !showPassword"
-                    :aria-label="showPassword
+                    x-bind:aria-label="showPassword
                         ? 'Ocultar senha'
                         : 'Mostrar senha'"
-                    :aria-pressed="showPassword.toString()"
+                    x-bind:aria-pressed="showPassword.toString()"
                     class="absolute inset-y-0 right-0
                            flex items-center px-3
                            text-slate-400
@@ -124,20 +121,32 @@
         {{-- Botão de acesso --}}
 
         <x-primary-button
-            class="w-full justify-center py-3"
+            class="w-full justify-center gap-2 py-3"
         >
 
             Entrar no sistema
+
+            <svg class="h-4 w-4"
+                 viewBox="0 0 24 24"
+                 fill="none"
+                 stroke="currentColor"
+                 stroke-width="2"
+                 stroke-linecap="round"
+                 stroke-linejoin="round"
+                 aria-hidden="true">
+
+                <path d="M5 12h14M12 5l7 7-7 7"/>
+
+            </svg>
 
         </x-primary-button>
 
     </form>
 
-
     {{-- Orientação sobre acesso --}}
 
-    <div class="mt-8 border-t border-border pt-6
-                text-center">
+    <div class="mt-8 border-t border-border
+                pt-6 text-center">
 
         <p class="text-sm font-medium text-slate-600">
 
@@ -145,7 +154,7 @@
 
         </p>
 
-        <p class="mt-1 text-sm text-muted">
+        <p class="mt-1 text-sm leading-relaxed text-muted">
 
             Entre em contato com o administrador
             do sistema.
@@ -153,7 +162,6 @@
         </p>
 
     </div>
-
 
     {{-- Aviso de segurança --}}
 
@@ -163,7 +171,7 @@
 
         <x-icon
             name="lock"
-            class="mt-0.5 h-4 w-4 text-muted"
+            class="mt-0.5 h-4 w-4 shrink-0 text-muted"
         />
 
         <p class="text-xs leading-relaxed text-muted">
@@ -176,11 +184,18 @@
 
     </div>
 
+    {{-- Privacidade --}}
+
     <div class="mt-6 text-center">
+
         <a href="{{ route('privacy') }}"
-            class="text-xs text-slate-500 hover:text-blue-600"> 
+           class="text-xs text-slate-500
+                  transition-colors hover:text-blue-600">
+
             Privacidade e proteção de dados
+
         </a>
+
     </div>
 
 </x-guest-layout>

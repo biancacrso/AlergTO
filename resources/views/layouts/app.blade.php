@@ -19,6 +19,8 @@
         'resources/js/app.js'
     ])
 
+    <link rel="icon" type="image/svg+xml" href="{{ asset('favicon.svg') }}">
+
 </head>
 
 <body class="min-h-screen bg-surface
@@ -104,28 +106,49 @@
 
             {{-- Rodapé --}}
 
-            <footer class="border-t border-border
-                           bg-white px-6 py-4">
+            <footer class="border-t border-border bg-white px-6 py-4">
 
-                <div class="flex flex-col gap-2
-                            text-xs text-muted
-                            sm:flex-row
-                            sm:items-center
-                            sm:justify-between">
+                <div class="flex flex-col gap-3 sm:flex-row
+                            sm:items-center sm:justify-between">
 
-                    <p>
+                    <div class="space-y-1">
 
-                        AlergTO — Sistema de Registro
-                        de Alergias
+                        <p class="text-xs font-medium text-slate-600">
+                            AlergTO - Tecnologia a favor da segurança assistencial.
+                        </p>
 
-                    </p>
+                        <p class="text-xs text-muted">
+                            © 2026 AlergTO. Todos os direitos reservados.
+                        </p>
 
-                    <p>
+                    </div>
 
-                        Ambiente de desenvolvimento
-                        • MVP
+                    <a href="{{ route('privacy') }}"
+                    class="inline-flex items-center gap-2
+                            text-xs font-medium text-blue-600
+                            transition-colors hover:text-blue-800
+                            hover:underline">
 
-                    </p>
+                        <svg class="h-4 w-4"
+                            viewBox="0 0 24 24"
+                            fill="none"
+                            stroke="currentColor"
+                            stroke-width="1.7"
+                            stroke-linecap="round"
+                            stroke-linejoin="round"
+                            aria-hidden="true">
+
+                            <path d="M12 22s8-4 8-11V5
+                                    l-8-3-8 3v6
+                                    c0 7 8 11 8 11z"/>
+
+                            <path d="M9 12l2 2 4-4"/>
+
+                        </svg>
+
+                        Privacidade e proteção de dados
+
+                    </a>
 
                 </div>
 

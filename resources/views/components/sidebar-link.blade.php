@@ -1,3 +1,4 @@
+
 @props([
     'href',
     'active' => false,
@@ -12,19 +13,29 @@
     @endif
 
     {{ $attributes->class([
-        'flex items-center gap-3 rounded-lg px-3 py-3',
+        'relative flex items-center gap-3 rounded-lg px-3 py-3',
         'text-sm font-medium transition-colors',
         'focus-visible:outline-none focus-visible:ring-2',
-        'focus-visible:ring-primary-500',
+        'focus-visible:ring-cyan-200',
 
-        'bg-primary-50 text-primary-700' => $active,
+        'bg-white/20 text-white' => $active,
 
-        'text-slate-600 hover:bg-slate-100 hover:text-heading'
+        'text-blue-50 hover:bg-white/10 hover:text-white'
             => !$active,
     ]) }}
 >
 
-    <x-icon :name="$icon" />
+    @if ($active)
+        <span class="absolute left-0 top-2 bottom-2
+                     w-1 rounded-r-full bg-cyan-200"
+              aria-hidden="true">
+        </span>
+    @endif
+
+    <x-icon
+        :name="$icon"
+        class="h-5 w-5 shrink-0"
+    />
 
     <span>{{ $slot }}</span>
 
