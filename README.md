@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="docs/images/logo.jpg" alt="AlergTO" width="55">
+<img src="docs/images/logo.jpg" alt="AlergTO" width="60">
 
 # AlergTO
 
@@ -25,7 +25,7 @@ O AlergTO é uma aplicação web destinada à consulta e ao registro de históri
 
 O projeto surgiu a partir da observação de desafios presentes no ambiente hospitalar relacionados à obtenção de informações sobre o histórico de alergias dos pacientes. Essas dificuldades podem estar associadas ao desconhecimento das próprias alergias, a barreiras linguísticas e culturais, a limitações cognitivas ou comunicacionais e a condições clínicas que dificultam ou impossibilitam a comunicação durante o atendimento, como situações de inconsciência ou desorientação.
 
-Desenvolvido no contexto acadêmico do curso de Bacharelado em Sistemas de Informação do Instituto Federal do Tocantins (IFTO), o projeto integra conhecimentos de desenvolvimento web, engenharia de software, banco de dados e segurança da informação.
+Desenvolvido no contexto acadêmico do curso de Bacharelado em Sistemas de Informação do Instituto Federal do Tocantins (IFTO) - Campus Paraíso do Tocantins, o projeto integra conhecimentos de desenvolvimento web, engenharia de software, banco de dados e segurança da informação.
 
 ## Problemática e solução proposta
 
@@ -386,7 +386,7 @@ Projeto desenvolvido em contexto acadêmico.
 
 ## Licença
 
-A licença de distribuição e utilização do código-fonte será definida pelos responsáveis pelo projeto. A disponibilização pública do código não implica autorização irrestrita de reutilização.
+O código-fonte do AlergTO é disponibilizado publicamente para fins de transparência, estudo e avaliação técnica. Sua utilização, modificação e redistribuição estão condicionadas aos termos de licenciamento aplicáveis ao projeto.
 
 ---
 
