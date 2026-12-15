@@ -27,3 +27,7 @@ _ide_helper.php
 Homestead.json
 Homestead.yaml
 Thumbs.db
+# AI development tools
+/CLAUDE.md
+/AGENTS.md
+/.claude/
