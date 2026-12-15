@@ -380,7 +380,7 @@ Linguagem e Técnicas de Programação III - 2026
 
 Projeto desenvolvido em contexto acadêmico.
 
-**Bianca Pereira Cardoso** — acadêmica de Sistemas de Informação e profissional de TI com atuação no ambiente hospitalar.
+**Bianca Pereira Cardoso** - acadêmica de Sistemas de Informação e profissional de TI com atuação no ambiente hospitalar.
 
 [GitHub](https://github.com/biancacrso)
 
